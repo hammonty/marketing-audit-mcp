@@ -71,4 +71,6 @@ If your client can't do OAuth, send an [Apify API token](https://console.apify.c
 - [Ad Landing Page Checker on Apify](https://apify.com/hammond_digital/revenue-journey-inspector)
 - Questions or bugs: open an issue in this repository.
 
+[Privacy](PRIVACY.md): the publisher receives no data; everything runs in your own Apify account.
+
 MIT licensed (this repository: plugin, skills and config). The Actors are paid services on Apify.
