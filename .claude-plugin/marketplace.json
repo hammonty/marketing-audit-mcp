@@ -1,0 +1,15 @@
+{
+  "name": "hammond-digital",
+  "description": "Marketing audit tools by Hammond Digital: tracking, consent and landing page checks for agencies and performance marketers.",
+  "owner": {
+    "name": "Hammond Digital",
+    "url": "https://apify.com/hammond_digital"
+  },
+  "plugins": [
+    {
+      "name": "marketing-audit",
+      "source": "./",
+      "description": "Tracking & consent audit (GA4, GTM, pixels, Consent Mode v2) and ad landing page checks, from inside Claude Code."
+    }
+  ]
+}

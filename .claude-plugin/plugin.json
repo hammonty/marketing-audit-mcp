@@ -1,0 +1,24 @@
+{
+  "name": "marketing-audit",
+  "version": "1.0.0",
+  "description": "Audit websites for GA4, GTM, ad pixels, cookie banners and Consent Mode v2, and check ad landing pages for 404s, lost UTMs and sold-out products. Runs two Apify Actors through Apify's hosted MCP server.",
+  "author": {
+    "name": "Hammond Digital",
+    "url": "https://apify.com/hammond_digital"
+  },
+  "homepage": "https://github.com/hammonty/marketing-audit-mcp",
+  "repository": "https://github.com/hammonty/marketing-audit-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ga4",
+    "google-tag-manager",
+    "consent-mode",
+    "tracking-audit",
+    "landing-page",
+    "utm",
+    "google-ads",
+    "apify",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://apify.com/privacy-policy"
+}
