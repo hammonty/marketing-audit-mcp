@@ -20,11 +20,11 @@ Both run as [Apify](https://apify.com/hammond_digital) Actors through Apify's of
 /plugin install marketing-audit@hammond-digital
 ```
 
-Then run `/mcp`, pick `apify` and sign in to Apify in the browser (a free account works). Done.
+Then run `/mcp`, pick `marketing-audit` and sign in to Apify in the browser (a free account works). Done.
 
 **Try it:** *"Audit tracking and consent on example.com and example.org"* or *"Check these landing pages for broken pages and lost UTMs: …"*
 
-The plugin connects Apify's official MCP server (`https://mcp.apify.com`) and adds two skills (`tracking-audit`, `landing-page-check`) that tell Claude which Actor to run, cap the cost of every run and answer with the verdict first.
+The plugin connects Apify's hosted MCP server (`mcp.apify.com`, limited to these two Actors) and adds two skills (`tracking-audit`, `landing-page-check`) that tell Claude which Actor to run, cap the cost of every run and answer with the verdict first.
 
 ## Use with any other MCP client
 

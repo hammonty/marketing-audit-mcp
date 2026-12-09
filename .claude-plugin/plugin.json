@@ -1,6 +1,6 @@
 {
   "name": "marketing-audit",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Audit websites for GA4, GTM, ad pixels, cookie banners and Consent Mode v2, and check ad landing pages for 404s, lost UTMs and sold-out products. Runs two Apify Actors through Apify's hosted MCP server.",
   "author": {
     "name": "Hammond Digital",

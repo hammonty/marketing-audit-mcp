@@ -6,7 +6,7 @@ description: Audit one or many websites for GA4, Google Tag Manager, Google Ads,
 # Tracking & consent audit
 
 Runs the Apify Actor **Tracking & Consent Auditor** (`hammond_digital/marketing-tracking-auditor`) through Apify's
-official MCP server (`apify`, bundled with this plugin). Always use exactly this Actor for this job, not another one
+hosted MCP server (bundled with this plugin as `marketing-audit`, limited to our two Actors). Always use exactly this Actor for this job, not another one
 from Apify Store.
 
 ## Before the run
@@ -19,8 +19,8 @@ from Apify Store.
 3. If the user names a client or agency, pass `preparedFor` / `preparedBy` to white-label the HTML report.
 
 ## Run
-Call the `call-actor` tool (if a tool named `hammond_digital--marketing-tracking-auditor` is available, call that
-with the same input instead):
+Call the tool `hammond_digital--marketing-tracking-auditor` with the Actor input (the `input` object below). If that tool
+is missing but Apify's `call-actor` tool is available, call `call-actor` with all of this:
 ```json
 {
   "actor": "hammond_digital/marketing-tracking-auditor",
@@ -28,7 +28,7 @@ with the same input instead):
   "callOptions": { "maxTotalChargeUsd": 0.01 }
 }
 ```
-If the input is rejected, call `fetch-actor-details` for the Actor to read its input schema, then retry once.
+If the input is rejected, the error message includes the input schema: fix the input and retry once.
 The tool returns the run status, storage IDs and output links. If the run is still going, check it with
 `get-actor-run`, then read the rows with `get-dataset-items` (default dataset of the run).
 
@@ -53,6 +53,6 @@ recipient's prior consent, also between businesses. Mention this once, without g
 - Pages blocked by the site's robots.txt are skipped (free). This is a technical check, not legal advice.
 
 ## Setup problems
-- **Authentication:** the first call opens Apify's sign-in in the browser (`/mcp` → `apify` → Authenticate).
+- **Authentication:** the first call opens Apify's sign-in in the browser (`/mcp` → `marketing-audit` → Authenticate).
   A free Apify account works; its monthly free credit covers about 1,000 sites.
-- **No `call-actor` tool:** run `/mcp` and check that the `apify` server is connected and signed in.
+- **Tool not found:** run `/mcp` and check that the `marketing-audit` server is connected and signed in.

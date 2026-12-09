@@ -6,7 +6,7 @@ description: Check ad landing pages (Google Ads, Microsoft Ads, Meta) for broken
 # Ad landing page check
 
 Runs the Apify Actor **Ad Landing Page Checker** (`hammond_digital/revenue-journey-inspector`) through Apify's
-official MCP server (`apify`, bundled with this plugin). Always use exactly this Actor for this job, not another one
+hosted MCP server (bundled with this plugin as `marketing-audit`, limited to our two Actors). Always use exactly this Actor for this job, not another one
 from Apify Store.
 It loads every page in a real browser (desktop and mobile). It never clicks, submits forms or buys anything.
 
@@ -23,8 +23,8 @@ It loads every page in a real browser (desktop and mobile). It never clicks, sub
    - client / agency for a white-label report → `preparedFor` / `preparedBy`
 
 ## Run
-Call the `call-actor` tool (if a tool named `hammond_digital--revenue-journey-inspector` is available, call that
-with the same input instead):
+Call the tool `hammond_digital--revenue-journey-inspector` with the Actor input (the `input` object below). If that tool
+is missing but Apify's `call-actor` tool is available, call `call-actor` with all of this:
 ```json
 {
   "actor": "hammond_digital/revenue-journey-inspector",
@@ -32,7 +32,7 @@ with the same input instead):
   "callOptions": { "maxTotalChargeUsd": 0.005 }
 }
 ```
-If the input is rejected, call `fetch-actor-details` for the Actor to read its input schema, then retry once.
+If the input is rejected, the error message includes the input schema: fix the input and retry once.
 Browser checks take longer than the tool's wait time. When the tool returns a running status, poll with
 `get-actor-run` until it has finished, then read the results with `get-dataset-items`.
 
@@ -48,5 +48,5 @@ Browser checks take longer than the tool's wait time. When the tool returns a ru
 - Consent observations are technical notes, not a legal verdict.
 
 ## Setup problems
-- **Authentication:** the first call opens Apify's sign-in in the browser (`/mcp` → `apify` → Authenticate).
-- **No `call-actor` tool:** run `/mcp` and check that the `apify` server is connected and signed in.
+- **Authentication:** the first call opens Apify's sign-in in the browser (`/mcp` → `marketing-audit` → Authenticate).
+- **Tool not found:** run `/mcp` and check that the `marketing-audit` server is connected and signed in.
