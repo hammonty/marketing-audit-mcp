@@ -3,7 +3,7 @@
   "name": "io.github.hammonty/marketing-audit",
   "title": "Marketing Tracking & Landing Page Audit",
   "description": "Audit GA4, GTM, ad pixels and Consent Mode v2 on any site; find broken ad landing pages.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://github.com/hammonty/marketing-audit-mcp",
   "repository": {
     "url": "https://github.com/hammonty/marketing-audit-mcp",

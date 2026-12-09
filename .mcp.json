@@ -2,7 +2,7 @@
   "mcpServers": {
     "apify": {
       "type": "http",
-      "url": "https://mcp.apify.com/?tools=hammond_digital/marketing-tracking-auditor,hammond_digital/revenue-journey-inspector"
+      "url": "https://mcp.apify.com"
     }
   }
 }

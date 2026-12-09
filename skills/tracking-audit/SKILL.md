@@ -5,22 +5,30 @@ description: Audit one or many websites for GA4, Google Tag Manager, Google Ads,
 
 # Tracking & consent audit
 
-Runs the Apify Actor **Tracking & Consent Auditor** (`hammond_digital/marketing-tracking-auditor`) through the
-`apify` MCP server bundled with this plugin. The tool is named `hammond_digital--marketing-tracking-auditor`.
+Runs the Apify Actor **Tracking & Consent Auditor** (`hammond_digital/marketing-tracking-auditor`) through Apify's
+official MCP server (`apify`, bundled with this plugin). Always use exactly this Actor for this job, not another one
+from Apify Store.
 
 ## Before the run
 1. Collect the websites: domains or page URLs from the user's message, a file in the project, or a list they paste.
    Remove duplicates. The homepage is audited unless a specific page is given.
 2. **Cost:** $0.005 per website that loads ($5 per 1,000). Unreachable sites and error pages are free.
    If the list has more than 200 sites, tell the user the maximum cost and ask before running.
-   Always set `maxUrls` to the number of sites, so a run can never cost more than expected.
+   Always set `maxUrls` to the number of sites and `maxTotalChargeUsd` to 0.005 × that number (see Run), so a run
+   can never cost more than expected.
 3. If the user names a client or agency, pass `preparedFor` / `preparedBy` to white-label the HTML report.
 
 ## Run
-Call `hammond_digital--marketing-tracking-auditor` with input like:
+Call the `call-actor` tool (if a tool named `hammond_digital--marketing-tracking-auditor` is available, call that
+with the same input instead):
 ```json
-{ "urls": ["example.com", "shop.example.de"], "maxUrls": 2, "preparedFor": "Acme GmbH", "preparedBy": "Your Agency" }
+{
+  "actor": "hammond_digital/marketing-tracking-auditor",
+  "input": { "urls": ["example.com", "shop.example.de"], "maxUrls": 2, "preparedFor": "Acme GmbH", "preparedBy": "Your Agency" },
+  "callOptions": { "maxTotalChargeUsd": 0.01 }
+}
 ```
+If the input is rejected, call `fetch-actor-details` for the Actor to read its input schema, then retry once.
 The tool returns the run status, storage IDs and output links. If the run is still going, check it with
 `get-actor-run`, then read the rows with `get-dataset-items` (default dataset of the run).
 
@@ -47,4 +55,4 @@ recipient's prior consent, also between businesses. Mention this once, without g
 ## Setup problems
 - **Authentication:** the first call opens Apify's sign-in in the browser (`/mcp` → `apify` → Authenticate).
   A free Apify account works; its monthly free credit covers about 1,000 sites.
-- **Tool not found:** run `/mcp` and check that the `apify` server is connected.
+- **No `call-actor` tool:** run `/mcp` and check that the `apify` server is connected and signed in.

@@ -9,7 +9,7 @@ Two audits, usable from Claude Code (as a plugin) or any MCP client:
 | **Tracking & Consent Auditor** | GA4, Google Tag Manager, Google Ads, Meta, TikTok, LinkedIn, Microsoft and Pinterest tags · 18 cookie banners (CMPs) · Google Consent Mode v2 · server-side GTM · AI-crawler rules in robots.txt · llms.txt | $0.005 per site |
 | **Ad Landing Page Checker** | 404s and soft 404s · redirect loops · lost UTM / gclid · sold-out products · forms and buy buttons missing on mobile · wrong tracking IDs · pixels firing before consent | $0.005 per page |
 
-Both run as [Apify](https://apify.com/hammond_digital) Actors through Apify's hosted MCP server. You only pay for sites that load; unreachable sites are free. Apify's free plan includes monthly credit that covers about 1,000 checks.
+Both run as [Apify](https://apify.com/hammond_digital) Actors through Apify's official hosted MCP server. You only pay for sites that load; unreachable sites are free. Apify's free plan includes monthly credit that covers about 1,000 checks.
 
 ![Tracking & consent audit report](docs/tracking-audit-report.png)
 
@@ -24,11 +24,11 @@ Then run `/mcp`, pick `apify` and sign in to Apify in the browser (a free accoun
 
 **Try it:** *"Audit tracking and consent on example.com and example.org"* or *"Check these landing pages for broken pages and lost UTMs: …"*
 
-The plugin adds two skills (`tracking-audit`, `landing-page-check`) that tell Claude how to run the audits, cap the cost and answer with the verdict first.
+The plugin connects Apify's official MCP server (`https://mcp.apify.com`) and adds two skills (`tracking-audit`, `landing-page-check`) that tell Claude which Actor to run, cap the cost of every run and answer with the verdict first.
 
 ## Use with any other MCP client
 
-Server URL (OAuth sign-in, no token in your config):
+Server URL limited to these two tools (OAuth sign-in, no token in your config):
 
 ```
 https://mcp.apify.com/?tools=hammond_digital/marketing-tracking-auditor,hammond_digital/revenue-journey-inspector

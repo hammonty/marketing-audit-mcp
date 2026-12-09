@@ -5,14 +5,16 @@ description: Check ad landing pages (Google Ads, Microsoft Ads, Meta) for broken
 
 # Ad landing page check
 
-Runs the Apify Actor **Ad Landing Page Checker** (`hammond_digital/revenue-journey-inspector`) through the
-`apify` MCP server bundled with this plugin. The tool is named `hammond_digital--revenue-journey-inspector`.
+Runs the Apify Actor **Ad Landing Page Checker** (`hammond_digital/revenue-journey-inspector`) through Apify's
+official MCP server (`apify`, bundled with this plugin). Always use exactly this Actor for this job, not another one
+from Apify Store.
 It loads every page in a real browser (desktop and mobile). It never clicks, submits forms or buys anything.
 
 ## Before the run
 1. Collect the destination URLs: from the user's message, an ad export in the project (read the final-URL column),
    or a sitemap the user points to. Remove duplicates.
-2. **Cost:** $0.005 per destination checked ($5 per 1,000). Set `maxDestinations` to the number of URLs.
+2. **Cost:** $0.005 per destination checked ($5 per 1,000). Set `maxDestinations` to the number of URLs and
+   `maxTotalChargeUsd` to 0.005 × that number.
    If there are more than 200, tell the user the maximum cost and ask before running.
 3. Optional, ask only if the user mentions them:
    - expected tracking IDs → `expectedTrackingIds`, e.g. `{"ga4": ["G-ABC123"], "gtm": ["GTM-XYZ"]}`
@@ -21,10 +23,16 @@ It loads every page in a real browser (desktop and mobile). It never clicks, sub
    - client / agency for a white-label report → `preparedFor` / `preparedBy`
 
 ## Run
-Call `hammond_digital--revenue-journey-inspector` with input like:
+Call the `call-actor` tool (if a tool named `hammond_digital--revenue-journey-inspector` is available, call that
+with the same input instead):
 ```json
-{ "destinationUrls": ["https://shop.example.com/product-a?utm_source=google"], "maxDestinations": 1 }
+{
+  "actor": "hammond_digital/revenue-journey-inspector",
+  "input": { "destinationUrls": ["https://shop.example.com/product-a?utm_source=google"], "maxDestinations": 1 },
+  "callOptions": { "maxTotalChargeUsd": 0.005 }
+}
 ```
+If the input is rejected, call `fetch-actor-details` for the Actor to read its input schema, then retry once.
 Browser checks take longer than the tool's wait time. When the tool returns a running status, poll with
 `get-actor-run` until it has finished, then read the results with `get-dataset-items`.
 
@@ -41,4 +49,4 @@ Browser checks take longer than the tool's wait time. When the tool returns a ru
 
 ## Setup problems
 - **Authentication:** the first call opens Apify's sign-in in the browser (`/mcp` → `apify` → Authenticate).
-- **Tool not found:** run `/mcp` and check that the `apify` server is connected.
+- **No `call-actor` tool:** run `/mcp` and check that the `apify` server is connected and signed in.
