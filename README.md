@@ -11,8 +11,6 @@ Two audits, usable from Claude Code (as a plugin) or any MCP client:
 
 Both run as [Apify](https://apify.com/hammond_digital) Actors through Apify's official hosted MCP server. You only pay for sites that load; unreachable sites are free. Apify's free plan includes monthly credit that covers about 1,000 checks.
 
-![Tracking & consent audit report](docs/tracking-audit-report.png)
-
 ## Install
 Install **Marketing Audit** from the Claude plugin directory, following
 [Claude Code's plugin instructions](https://code.claude.com/docs/en/discover-plugins). After installing, open the MCP
@@ -41,7 +39,7 @@ If your client can't do OAuth, send an [Apify API token](https://console.apify.c
 - **A table per site:** analytics, ad platforms, consent banner, Consent Mode.
 - **A white-label HTML report** with your client's and your agency's name, ready to send or print to PDF.
 
-![Ad landing page report](docs/landing-page-report.png)
+See the report screenshots on the Actor pages: [Tracking & Consent Auditor](https://apify.com/hammond_digital/marketing-tracking-auditor) and [Ad Landing Page Checker](https://apify.com/hammond_digital/revenue-journey-inspector).
 
 ## Good uses
 
