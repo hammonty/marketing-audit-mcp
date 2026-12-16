@@ -1,36 +1,22 @@
-# Marketing Audit for Claude Code & MCP
+# Marketing Audit for Claude
 
 **Ask your AI agent "Is Consent Mode v2 set up on these 40 client sites?" or "Which of our ad landing pages are broken?" and get a ranked fix list plus a client-ready report.**
 
-Two audits, usable from Claude Code (as a plugin) or any MCP client:
+Two audits, used from Claude as a plugin:
 
 | Tool | What it checks | Price |
 |---|---|---|
 | **Tracking & Consent Auditor** | GA4, Google Tag Manager, Google Ads, Meta, TikTok, LinkedIn, Microsoft and Pinterest tags · 18 cookie banners (CMPs) · Google Consent Mode v2 · server-side GTM · AI-crawler rules in robots.txt · llms.txt | $0.005 per site |
 | **Ad Landing Page Checker** | 404s and soft 404s · redirect loops · lost UTM / gclid · sold-out products · forms and buy buttons missing on mobile · wrong tracking IDs · pixels firing before consent | $0.005 per page |
 
-Both run as [Apify](https://apify.com/hammond_digital) Actors through Apify's official hosted MCP server. You only pay for sites that load; unreachable sites are free. Apify's free plan includes monthly credit that covers about 1,000 checks.
+Both run as Actors from the Apify publisher "hammond_digital", through Apify's official hosted MCP server. You only pay for sites that load; unreachable sites are free. Apify's free plan includes monthly credit that covers about 1,000 checks.
 
-## Install
-Install **Marketing Audit** from the Claude plugin directory, following
-[Claude Code's plugin instructions](https://code.claude.com/docs/en/discover-plugins). After installing, open the MCP
-servers list in Claude Code, pick `marketing-audit` and sign in to Apify in the browser (a free account works). Done.
+## Setup
+Install **Marketing Audit** from the Claude plugin directory. After installing, open the list of MCP servers in Claude, pick "marketing-audit" and sign in to Apify in the browser (a free account works). Done.
 
 **Try it:** *"Audit tracking and consent on example.com and example.org"* or *"Check these landing pages for broken pages and lost UTMs: …"*
 
-The plugin connects Apify's hosted MCP server (`mcp.apify.com`, limited to these two Actors) and adds two skills (`tracking-audit`, `landing-page-check`) that tell Claude which Actor to run, cap the cost of every run and answer with the verdict first.
-
-## Use with any other MCP client
-
-Server URL limited to these two tools (OAuth sign-in, no token in your config):
-
-```
-https://mcp.apify.com/?tools=hammond_digital/marketing-tracking-auditor,hammond_digital/revenue-journey-inspector
-```
-
-Add that URL as a remote (HTTP) MCP server in your client's settings, as its own documentation describes.
-
-If your client can't do OAuth, send an [Apify API token](https://console.apify.com/settings/integrations) as `Authorization: Bearer <token>`. Keep the token out of repositories.
+The plugin connects Apify's hosted MCP server, limited to these two Actors, and adds two skills (tracking audit and landing page check) that tell Claude which Actor to run, cap the cost of every run and answer with the verdict first.
 
 ## What you get back
 
@@ -39,7 +25,7 @@ If your client can't do OAuth, send an [Apify API token](https://console.apify.c
 - **A table per site:** analytics, ad platforms, consent banner, Consent Mode.
 - **A white-label HTML report** with your client's and your agency's name, ready to send or print to PDF.
 
-See the report screenshots on the Actor pages: [Tracking & Consent Auditor](https://apify.com/hammond_digital/marketing-tracking-auditor) and [Ad Landing Page Checker](https://apify.com/hammond_digital/revenue-journey-inspector).
+Report screenshots are on the two Actor pages in the Apify Store.
 
 ## Good uses
 
@@ -55,11 +41,7 @@ See the report screenshots on the Actor pages: [Tracking & Consent Auditor](http
 - The landing page checker runs from a data centre. Geo-blocks or bot protection can change what it sees.
 - Pages blocked by a site's robots.txt are skipped and not charged. Technical checks, not legal advice.
 
-## Links
-
-- [Tracking & Consent Auditor on Apify](https://apify.com/hammond_digital/marketing-tracking-auditor)
-- [Ad Landing Page Checker on Apify](https://apify.com/hammond_digital/revenue-journey-inspector)
-- Questions or bugs: open an issue in this repository.
+Questions or bugs: open an issue in this repository.
 
 [Privacy](PRIVACY.md): the publisher receives no data; everything runs in your own Apify account.
 
