@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pdf-to-markdown": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=hammond_digital/pdf-to-text-markdown-ocr"
+    }
+  }
+}
