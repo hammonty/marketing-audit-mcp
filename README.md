@@ -8,7 +8,7 @@ Add **PDF & Scan to Markdown** from the Claude plugin directory. When Claude ask
 **Try it:** *"Convert this PDF to Markdown and list its tables: …"*
 
 ## Cost
-$0.0015 per document plus $0.0082 per OCR page, billed by Apify to your Apify account. Failed files are free. The skill caps every run with a maximum number of documents and a maximum total charge.
+0.0015 USD per document plus 0.0082 USD per OCR page, billed by Apify to your Apify account. Failed files are free. The skill caps every run with a maximum number of documents and a maximum total charge.
 
 ## Privacy and limits
 Files are read from the links you give and stay in your own Apify storage. No login-protected files. Handwriting and very poor scans read badly. See [Privacy](PRIVACY.md).

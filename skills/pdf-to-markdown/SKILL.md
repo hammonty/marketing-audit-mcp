@@ -12,7 +12,7 @@ If the file is already on the user's computer and is small, reading it locally m
 ## Before the run
 1. Collect direct links to the files (they must download as a PDF or image, not an HTML viewer page). Only files the
    user has the right to process.
-2. **Cost:** $0.0015 per document converted + $0.0082 per page read with OCR (only pages without a text layer).
+2. **Cost:** 0.0015 USD per document converted + 0.0082 USD per page read with OCR (only pages without a text layer).
    Failed files are free. For more than 50 documents, or a scan-heavy batch, tell the user the maximum cost and ask.
    Always set `maxDocuments` to the number of files and `maxTotalChargeUsd` as a cap (see Run).
 3. Scanned pages in another language → set `ocrLanguages` (e.g. `["eng","deu"]`). For a vector database set
