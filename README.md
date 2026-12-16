@@ -1,6 +1,6 @@
 # PDF & Scan to Markdown (OCR) — Claude plugin and MCP server
 
-![Demo: the run report from the summary to the converted Markdown and tables (example files)](https://raw.githubusercontent.com/hammonty/marketing-audit-mcp/main/docs/pdf-to-text-demo.gif)
+![Demo: the run report from the summary to the converted Markdown and tables (example files)](https://raw.githubusercontent.com/hammonty/marketing-audit-mcp/assets/docs/pdf-to-text-demo.gif)
 
 Ask Claude (or any MCP client) to **turn PDFs and scans at public links into clean Markdown, text, tables and RAG
 chunks**. It runs the Apify Actor [PDF to Text & Markdown with OCR](https://apify.com/hammond_digital/pdf-to-text-markdown-ocr):
