@@ -11,12 +11,9 @@ Two audits, used from Claude as a plugin:
 
 Both run as Actors from the Apify publisher "hammond_digital", through Apify's official hosted MCP server. You only pay for sites that load; unreachable sites are free. Apify's free plan includes monthly credit that covers about 1,000 checks.
 
-## Getting started
-Add **Marketing Audit** from the Claude plugin directory. When Claude asks, sign in to Apify in the browser (a free account works). Done.
-
 **Try it:** *"Audit tracking and consent on example.com and example.org"* or *"Check these landing pages for broken pages and lost UTMs: …"*
 
-The plugin connects Apify's hosted MCP server, limited to these two Actors, and adds two skills (tracking audit and landing page check) that tell Claude which Actor to run, cap the cost of every run and answer with the verdict first.
+The plugin connects Apify's hosted MCP server, limited to these two Actors, and adds two skills (tracking audit and landing page check) that tell Claude which Actor to use, cap the cost of every run and answer with the verdict first. You sign in to Apify (a free account works) when Claude asks.
 
 ## What you get back
 
