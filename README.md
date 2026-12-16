@@ -6,8 +6,8 @@ Two audits, used from Claude as a plugin:
 
 | Tool | What it checks | Price |
 |---|---|---|
-| **Tracking & Consent Auditor** | GA4, Google Tag Manager, Google Ads, Meta, TikTok, LinkedIn, Microsoft and Pinterest tags · 18 cookie banners (CMPs) · Google Consent Mode v2 · server-side GTM · AI-crawler rules in robots.txt · llms.txt | $0.005 per site |
-| **Ad Landing Page Checker** | 404s and soft 404s · redirect loops · lost UTM / gclid · sold-out products · forms and buy buttons missing on mobile · wrong tracking IDs · pixels firing before consent | $0.005 per page |
+| **Tracking & Consent Auditor** | GA4, Google Tag Manager, Google Ads, Meta, TikTok, LinkedIn, Microsoft and Pinterest tags · 18 cookie banners (CMPs) · Google Consent Mode v2 · server-side GTM · AI-crawler rules in robots.txt · llms.txt | 0.005 USD per site |
+| **Ad Landing Page Checker** | 404s and soft 404s · redirect loops · lost UTM / gclid · sold-out products · forms and buy buttons missing on mobile · wrong tracking IDs · pixels firing before consent | 0.005 USD per page |
 
 Both run as Actors from the Apify publisher "hammond_digital", through Apify's official hosted MCP server. You only pay for sites that load; unreachable sites are free. Apify's free plan includes monthly credit that covers about 1,000 checks.
 
@@ -29,7 +29,7 @@ Report screenshots are on the two Actor pages in the Apify Store.
 
 ## Good uses
 
-1. **Monthly client checks:** every client domain in one run, about $0.20 for 40 sites.
+1. **Monthly client checks:** every client domain in one run, about 0.20 USD for 40 sites.
 2. **Before and after a site relaunch:** catch lost tags, broken redirects and dropped UTMs.
 3. **Agency prospecting:** rank a list of business websites by tracking problems, then offer a fix.
    Uses public website data only and returns no contact details. In Germany and much of the EU, advertising by

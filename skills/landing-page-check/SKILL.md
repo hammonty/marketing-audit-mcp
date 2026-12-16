@@ -13,7 +13,7 @@ It loads every page in a real browser (desktop and mobile). It never clicks, sub
 ## Before the run
 1. Collect the destination URLs: from the user's message, an ad report file in the project (read the final-URL column),
    or a sitemap the user points to. Remove duplicates.
-2. **Cost:** $0.005 per destination checked ($5 per 1,000). Set `maxDestinations` to the number of URLs and
+2. **Cost:** 0.005 USD per destination checked (5 USD per 1,000). Set `maxDestinations` to the number of URLs and
    `maxTotalChargeUsd` to 0.005 × that number.
    If there are more than 200, tell the user the maximum cost and ask before running.
 3. Optional, ask only if the user mentions them:

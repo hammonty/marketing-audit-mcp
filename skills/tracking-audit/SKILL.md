@@ -12,7 +12,7 @@ from Apify Store.
 ## Before the run
 1. Collect the websites: domains or page URLs from the user's message, a file in the project, or a list they paste.
    Remove duplicates. The homepage is audited unless a specific page is given.
-2. **Cost:** $0.005 per website that loads ($5 per 1,000). Unreachable sites and error pages are free.
+2. **Cost:** 0.005 USD per website that loads (5 USD per 1,000). Unreachable sites and error pages are free.
    If the list has more than 200 sites, tell the user the maximum cost and ask before running.
    Always set `maxUrls` to the number of sites and `maxTotalChargeUsd` to 0.005 × that number (see Run), so a run
    can never cost more than expected.
