@@ -2,8 +2,8 @@
 
 Ask Claude to **turn PDFs and scans at public links into clean Markdown, text, tables and RAG chunks**. It runs the Apify Actor "PDF to Text & Markdown with OCR" from the Apify publisher "hammond_digital": OCR only for pages without a text layer (14 languages, English and German built in), headers and footers removed, tables as Markdown and CSV, chunks with page numbers and headings.
 
-## Setup
-Install **PDF & Scan to Markdown** from the Claude plugin directory. After installing, open the list of MCP servers in Claude, pick "pdf-to-markdown" and sign in to Apify in the browser (a free account works).
+## Getting started
+Add **PDF & Scan to Markdown** from the Claude plugin directory. When Claude asks, sign in to Apify in the browser (a free account works).
 
 **Try it:** *"Convert this PDF to Markdown and list its tables: …"*
 
