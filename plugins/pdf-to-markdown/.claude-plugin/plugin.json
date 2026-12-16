@@ -1,0 +1,14 @@
+{
+  "name": "pdf-to-markdown",
+  "version": "1.0.0",
+  "description": "Turn PDFs and scanned images into clean Markdown, plain text, tables (Markdown/CSV) and RAG chunks with page numbers. OCR only for pages without a text layer (14 languages, English + German built in). Runs an Apify Actor through Apify's hosted MCP server.",
+  "author": {
+    "name": "Hammond Digital",
+    "url": "https://apify.com/hammond_digital"
+  },
+  "homepage": "https://github.com/hammonty/marketing-audit-mcp/tree/main/plugins/pdf-to-markdown",
+  "repository": "https://github.com/hammonty/marketing-audit-mcp",
+  "license": "MIT",
+  "keywords": ["pdf", "markdown", "ocr", "rag", "pdf-to-text", "tables", "chunking", "apify", "mcp"],
+  "privacyPolicyUrl": "https://github.com/hammonty/marketing-audit-mcp/blob/main/PRIVACY.md"
+}

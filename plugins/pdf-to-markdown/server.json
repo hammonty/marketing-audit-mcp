@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hammonty/pdf-to-markdown",
+  "title": "PDF & Scan to Markdown (OCR) for AI",
+  "description": "Convert PDFs and scanned images to clean Markdown, text, tables and RAG chunks; OCR only where needed.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/hammonty/marketing-audit-mcp/tree/main/plugins/pdf-to-markdown",
+  "repository": {
+    "url": "https://github.com/hammonty/marketing-audit-mcp",
+    "source": "github",
+    "subfolder": "plugins/pdf-to-markdown"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=hammond_digital/pdf-to-text-markdown-ocr"
+    }
+  ]
+}

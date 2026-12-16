@@ -23,3 +23,11 @@ Apify processes the data as the platform provider: [Apify privacy policy](https:
 
 ## Contact
 Questions: open an issue at https://github.com/hammonty/marketing-audit-mcp/issues.
+
+## PDF & Scan to Markdown plugin (added 16 December 2026)
+- When you ask for a conversion, Claude sends the **document links** (or an Apify storage key) and your conversion
+  settings to Apify's hosted MCP server. Apify runs the Actor PDF to Text & Markdown with OCR **in your own Apify
+  account**; the files and results stay in your Apify storage under your plan's retention rules.
+- Only process files you have the right to process. The Actor leaves author names out of the document metadata.
+  PDF passwords are stored encrypted by Apify and never written to the log or output.
+- The publisher has no access to your files or results; Apify reports aggregate usage counts (users and runs) only.
