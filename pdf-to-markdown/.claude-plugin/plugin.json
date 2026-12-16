@@ -6,7 +6,7 @@
     "name": "Hammond Digital",
     "url": "https://apify.com/hammond_digital"
   },
-  "homepage": "https://github.com/hammonty/marketing-audit-mcp/tree/pdf-to-markdown",
+  "homepage": "https://github.com/hammonty/marketing-audit-mcp/tree/pdf-to-markdown/pdf-to-markdown",
   "repository": "https://github.com/hammonty/marketing-audit-mcp",
   "license": "MIT",
   "keywords": [
@@ -20,5 +20,5 @@
     "apify",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://github.com/hammonty/marketing-audit-mcp/blob/pdf-to-markdown/PRIVACY.md"
+  "privacyPolicyUrl": "https://github.com/hammonty/marketing-audit-mcp/blob/pdf-to-markdown/pdf-to-markdown/PRIVACY.md"
 }
