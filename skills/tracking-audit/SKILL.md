@@ -1,6 +1,6 @@
 ---
 name: tracking-audit
-description: Audit one or many websites for GA4, Google Tag Manager, Google Ads, Meta, TikTok, LinkedIn, Microsoft and Pinterest tags, cookie consent banners (CMPs), Google Consent Mode v2, server-side GTM hints, AI-crawler robots.txt rules and llms.txt. Use when the user asks what tracking is installed on a site, whether Consent Mode v2 is set up, whether a site has a cookie banner, wants a tracking or consent audit for clients, or wants to rank a list of business websites by tracking problems (agency prospect qualification).
+description: Audit one or many websites for GA4, Google Tag Manager, Google Ads, Meta, TikTok, LinkedIn, Microsoft and Pinterest tags, cookie consent banners (CMPs), Google Consent Mode v2, server-side GTM hints, AI-crawler robots.txt rules and llms.txt. Use when the user asks which tracking a site uses, whether Consent Mode v2 is set up, whether a site has a cookie banner, wants a tracking or consent audit for clients, or wants to rank a list of business websites by tracking problems (agency prospect qualification).
 ---
 
 # Tracking & consent audit
@@ -47,12 +47,12 @@ recipient's prior consent, also between businesses. Mention this once, without g
 
 ## Be honest about limits
 - It reads the page HTML, like a browser would. Tags that fire **only** inside a GTM container are not visible
-  (the container itself is detected). "Not found" means "not in the page source", not "definitely not installed".
+  (the container itself is detected). "Not found" means "not in the page source", not "definitely not there".
 - Consent Mode set only inside a consent-platform script can show as `false` on a correctly set-up site.
   Say "check in Tag Assistant" rather than "broken" in that case.
 - Pages blocked by the site's robots.txt are skipped (free). This is a technical check, not legal advice.
 
-## Setup problems
+## If something goes wrong
 - **Authentication:** the first call opens Apify's sign-in in the browser (`/mcp` → `marketing-audit` → Authenticate).
   A free Apify account works; its monthly free credit covers about 1,000 sites.
 - **Tool not found:** run `/mcp` and check that the `marketing-audit` server is connected and signed in.

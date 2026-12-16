@@ -11,7 +11,7 @@ from Apify Store.
 It loads every page in a real browser (desktop and mobile). It never clicks, submits forms or buys anything.
 
 ## Before the run
-1. Collect the destination URLs: from the user's message, an ad export in the project (read the final-URL column),
+1. Collect the destination URLs: from the user's message, an ad report file in the project (read the final-URL column),
    or a sitemap the user points to. Remove duplicates.
 2. **Cost:** $0.005 per destination checked ($5 per 1,000). Set `maxDestinations` to the number of URLs and
    `maxTotalChargeUsd` to 0.005 × that number.
@@ -47,6 +47,6 @@ Browser checks take longer than the tool's wait time. When the tool returns a ru
   for real visitors. Findings carry a confidence level; repeat them as given.
 - Consent observations are technical notes, not a legal verdict.
 
-## Setup problems
+## If something goes wrong
 - **Authentication:** the first call opens Apify's sign-in in the browser (`/mcp` → `marketing-audit` → Authenticate).
 - **Tool not found:** run `/mcp` and check that the `marketing-audit` server is connected and signed in.
