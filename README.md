@@ -13,14 +13,10 @@ Both run as [Apify](https://apify.com/hammond_digital) Actors through Apify's of
 
 ![Tracking & consent audit report](docs/tracking-audit-report.png)
 
-## Install in Claude Code (2 commands)
-
-```
-/plugin marketplace add hammonty/marketing-audit-mcp
-/plugin install marketing-audit@hammond-digital
-```
-
-Then run `/mcp`, pick `marketing-audit` and sign in to Apify in the browser (a free account works). Done.
+## Install
+Install **Marketing Audit** from the Claude plugin directory, following
+[Claude Code's plugin instructions](https://code.claude.com/docs/en/discover-plugins). After installing, open the MCP
+servers list in Claude Code, pick `marketing-audit` and sign in to Apify in the browser (a free account works). Done.
 
 **Try it:** *"Audit tracking and consent on example.com and example.org"* or *"Check these landing pages for broken pages and lost UTMs: …"*
 
@@ -34,11 +30,7 @@ Server URL limited to these two tools (OAuth sign-in, no token in your config):
 https://mcp.apify.com/?tools=hammond_digital/marketing-tracking-auditor,hammond_digital/revenue-journey-inspector
 ```
 
-Claude Code without the plugin:
-
-```bash
-claude mcp add --transport http apify "https://mcp.apify.com/?tools=hammond_digital/marketing-tracking-auditor,hammond_digital/revenue-journey-inspector"
-```
+Add that URL as a remote (HTTP) MCP server in your client's settings, as its own documentation describes.
 
 If your client can't do OAuth, send an [Apify API token](https://console.apify.com/settings/integrations) as `Authorization: Bearer <token>`. Keep the token out of repositories.
 
