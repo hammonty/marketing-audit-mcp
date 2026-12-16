@@ -1,6 +1,6 @@
 {
   "name": "hammond-digital",
-  "description": "Tools by Hammond Digital for Claude Code: marketing audits (tracking, consent, landing pages) and PDF/scan to Markdown with OCR.",
+  "description": "Marketing audit tools by Hammond Digital: tracking, consent and landing page checks for agencies and performance marketers.",
   "owner": {
     "name": "Hammond Digital",
     "url": "https://apify.com/hammond_digital"
@@ -10,11 +10,6 @@
       "name": "marketing-audit",
       "source": "./",
       "description": "Tracking & consent audit (GA4, GTM, pixels, Consent Mode v2) and ad landing page checks, from inside Claude Code."
-    },
-    {
-      "name": "pdf-to-markdown",
-      "source": "./plugins/pdf-to-markdown",
-      "description": "Convert PDFs and scans at public links into clean Markdown, text, tables and RAG chunks, with OCR only where needed."
     }
   ]
 }

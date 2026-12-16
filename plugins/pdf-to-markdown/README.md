@@ -8,7 +8,7 @@ OCR only for pages without a text layer (14 languages, English + German built in
 tables as Markdown and CSV, chunks with page numbers and headings.
 
 ## Install
-- **Claude Code:** `/plugin marketplace add hammonty/marketing-audit-mcp`, then `/plugin install pdf-to-markdown@hammond-digital`.
+- **Claude Code / Claude:** install it from the Claude plugin directory (search "PDF & Scan to Markdown").
 - **Any MCP client:** server URL `https://mcp.apify.com/?tools=hammond_digital/pdf-to-text-markdown-ocr`
   (sign in with Apify OAuth, or send `Authorization: Bearer <your Apify token>`).
 
